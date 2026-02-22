@@ -9,7 +9,7 @@ export default function Footer() {
         <div className="max-w-6xl mx-auto">
           <div className="grid md:grid-cols-3 gap-8 mb-8">
             <div>
-              <h3 className="text-2xl font-bold mb-4">{'<Dev />'}</h3>
+              <h3 className="text-2xl font-bold mb-4">{'<satish />'}</h3>
               <p className="text-gray-400 leading-relaxed">
                 Building beautiful and functional web applications with React. Let's create something amazing together.
               </p>

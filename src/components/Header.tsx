@@ -36,7 +36,7 @@ export default function Header() {
             href="#home"
             className="text-2xl font-bold text-white hover:text-blue-400 transition-colors"
           >
-            {'<Dev />'}
+            {'<Satish />'}
           </a>
 
           <div className="hidden md:flex items-center gap-8">
