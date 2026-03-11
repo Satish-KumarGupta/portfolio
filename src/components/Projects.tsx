@@ -2,7 +2,14 @@ import { ExternalLink, Github } from 'lucide-react';
 
 export default function Projects() {
   const projects = [
-    {
+     {
+      title: 'E-Commerce Redux-Toolkit',
+      description: 'A modern, responsive website for a technology company showcasing their Products. Built with React and modern design principles.',
+      image: 'https://images.pexels.com/photos/326503/pexels-photo-326503.jpeg?auto=compress&cs=tinysrgb&w=800',
+      technologies: ['TypeScript', 'JSX', 'Tailwinds Css', 'Responsive Design'],
+      liveUrl: 'https://e-commerce-redux-app.vercel.app/',
+      githubUrl: '#',
+    },{
       title: 'TeckblueHost Tech',
       description: 'A modern, responsive website for a technology company showcasing their services, portfolio, and client testimonials. Built with React and modern design principles.',
       image: 'https://images.pexels.com/photos/326503/pexels-photo-326503.jpeg?auto=compress&cs=tinysrgb&w=800',
